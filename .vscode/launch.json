@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Launch Main (Lab4)",
+            "request": "launch",
+            "mainClass": "ua.main.Main",
+            "cwd": "${workspaceFolder}"
+        },
+        {
+            "type": "java",
+            "name": "Run RepositoryTests",
+            "request": "launch",
+            "mainClass": "ua.tests.RepositoryTests",
+            "cwd": "${workspaceFolder}"
+        }
+    ]
+}
